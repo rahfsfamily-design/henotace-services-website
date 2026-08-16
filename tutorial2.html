@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Henotace Laboratory - HTML Tutorial</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5fafa;
+            color: #263238;
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #07545d;
+            color: white;
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        .lesson {
+            background: white;
+            margin-bottom: 25px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+        }
+
+        h2 {
+            color: #087f8c;
+        }
+
+        h3 {
+            color: #07545d;
+        }
+
+        code {
+            background: #eef4f5;
+            padding: 3px 6px;
+            border-radius: 4px;
+        }
+
+        pre {
+            background: #172b30;
+            color: #d9f7fa;
+            padding: 20px;
+            overflow-x: auto;
+            border-radius: 8px;
+        }
+
+        .tip {
+            background: #eaf8f9;
+            border-left: 5px solid #087f8c;
+            padding: 15px;
+            margin-top: 15px;
+        }
+
+        a {
+            color: #087f8c;
+        }
+
+        footer {
+            background: #07545d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Henotace Laboratory</h1>
+
+        <p>Beginner HTML Website Tutorial</p>
+
+    </header>
+
+
+    <main class="container">
+
+        <!-- LESSON 1 -->
+
+        <section class="lesson">
+
+            <h2>Lesson 1: What is HTML?</h2>
+
+            <p>
+                HTML means HyperText Markup Language.
+                It is used to structure content on web pages.
+            </p>
+
+            <p>
+                HTML uses elements such as headings, paragraphs,
+                links, images, forms and sections.
+            </p>
+
+            <div class="tip">
+                <strong>Tip:</strong>
+                HTML controls the structure of your webpage.
+                CSS controls its appearance, while JavaScript
+                can add behavior.
+            </div>
+
+        </section>
+
+
+        <!-- LESSON 2 -->
+
+        <section class="lesson">
+
+            <h2>Lesson 2: Create Your HTML File</h2>
+
+            <p>
+                Create a folder called:
+            </p>
+
+            <pre>henotace-laboratory</pre>
+
+            <p>
+                Inside that folder create:
+            </p>
+
+            <pre>index.html</pre>
+
+            <p>
+                The <code>.html</code> extension tells the computer
+                that the file is an HTML document.
+            </p>
+
+        </section>
+
+
+        <!-- LESSON 3 -->
+
+        <section class="lesson">
+
+            <h2>Lesson 3: Basic HTML Structure</h2>
+
+            <pre>&lt;!DOCTYPE html&gt;
+
+&lt;html&gt;
+
+&lt;head&gt;
+    &lt;title&gt;My Website&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+    &lt;h1&gt;Hello World&lt;/h1&gt;
+
+    &lt;p&gt;
+        This is my first website.
+    &lt;/p&gt;
+
+&lt;/body&gt;
+
+&lt;/html&gt;</pre>
+
+            <p>
+                The <code>&lt;head&gt;</code> contains information
+                about the document, while the <code>&lt;body&gt;</code>
+                contains the content displayed to visitors.
+            </p>
+
+        </section>
+
+
+        <!-- LESSON 4 -->
+
+        <section class="lesson">
+
+            <h2>Lesson 4: Headings</h2>
+
+            <p>
+                HTML provides headings from
+                <code>&lt;h1&gt;</code> through
+                <code>&lt;h6&gt;</code>.
+            </p>
+
+            <pre>&lt;h1&gt;Henotace Laboratory&lt;/h1&gt;
+
+&lt;h2&gt;Our Services&lt;/h2&gt;
+
+&lt;h3&gt;Haematology&lt;/h3&gt;</pre>
+
+        </section>
+
+
+        <!-- LESSON 5 -->
+
+        <section class="lesson">
+
+            <h2>Lesson 5: Paragraphs</h2>
+
+            <p>
+                Paragraphs use the
+                <code>&lt;p&gt;</code> element.
+            </p>
+
+            <pre>&lt;p&gt;
+    Henotace Laboratory provides
+    laboratory testing services.
+&lt;/p&gt;</pre>
+
+        </section>
+
+
+        <!-- LESSON 6 -->
+
+        <section class="lesson">
+
+            <h2>Lesson 6: Links</h2>
+
+            <p>
+                Links use the
+                <code>&lt;a&gt;</code> element.
+            </p>
+
+            <pre>&lt;a href="#services"&gt;
+    Our Services
+&lt;/a&gt;</pre>
+
+            <p>
+                The <code>href</code> attribute tells the browser
+                where the link should go.
+            </p>
+
+        </section>
+
+
+        <!-- LESSON 7 -->
+
+        <section class="lesson">
+
+            <h2>Lesson 7: Images</h2>
+
+            <p>
+                Images use the
+                <code>&lt;img&gt;</code> element.
+            </p>
+
+            <pre>&lt;img
+    src="laboratory.jpg"
+    alt="Henotace Laboratory"
+&gt;</pre>
+
+            <p>
+                The <code>src</code> specifies the image location,
+                while <code>alt</code> provides alternative text.
+            </p>
+
+        </section>
+
+
+        <!-- LESSON 8 -->
+
+        <section class="lesson">
+
+            <h2>Lesson 8: Creating Services</h2>
+
+            <p>
+                You can create service cards using
+                <code>&lt;div&gt;</code> elements.
+            </p>
+
+            <pre>&lt;div class="card"&gt;
+
+    &lt;h3&gt;Haematology&lt;/h3&gt;
+
+    &lt;p&gt;
+        Blood laboratory investigations.
+    &lt;/p&gt;
+
+&lt;/div&gt;</pre>
+
+        </section>
+
+
+        <!-- LESSON 9 -->
+
+        <section class="lesson">
+
+            <h2>Lesson 9: Creating a Form</h2>
+
+            <p>
+                Forms allow visitors to enter information.
+            </p>
+
+            <pre>&lt;form&gt;
+
+    &lt;label&gt;Full Name&lt;/label&gt;
+
+    &lt;input
+        type="text"
+        placeholder="Enter your name"
+    &gt;
+
+    &lt;label&gt;Email&lt;/label&gt;
+
+    &lt;input
+        type="email"
+        placeholder="Enter your email"
+    &gt;
+
+    &lt;button type="submit"&gt;
+        Submit
+    &lt;/button&gt;
+
+&lt;/form&gt;</pre>
+
+        </section>
+
+
+        <!-- LESSON 10 -->
+
+        <section class="lesson">
+
+            <h2>Lesson 10: CSS</h2>
+
+            <p>
+                CSS is used to make your HTML website attractive.
+            </p>
+
+            <pre>body {
+    font-family: Arial;
+    background: white;
+    color: #333;
+}
+
+h1 {
+    color: #087f8c;
+}</pre>
+
+        </section>
+
+
+        <!-- LESSON 11 -->
+
+        <section class="lesson">
+
+            <h2>Lesson 11: JavaScript</h2>
+
+            <p>
+                JavaScript can make your website interactive.
+            </p>
+
+            <pre>&lt;script&gt;
+
+function welcome() {
+
+    alert("Welcome to Henotace Laboratory!");
+
+}
+
+&lt;/script&gt;</pre>
+
+        </section>
+
+
+        <!-- LESSON 12 -->
+
+        <section class="lesson">
+
+            <h2>Lesson 12: Connect the Tutorial</h2>
+
+            <p>
+                Add the tutorial to your website navigation:
+            </p>
+
+            <pre>&lt;a href="tutorial.html"&gt;
+    HTML Tutorial
+&lt;/a&gt;</pre>
+
+            <p>
+                Now your website will have a separate tutorial page.
+            </p>
+
+        </section>
+
+
+        <!-- FINAL -->
+
+        <section class="lesson">
+
+            <h2>Final Project</h2>
+
+            <p>
+                Your project should now look like this:
+            </p>
+
+            <pre>henotace-laboratory/
+│
+├── index.html
+│
+└── tutorial.html</pre>
+
+            <div class="tip">
+
+                <strong>Next step:</strong>
+
+                Open <code>index.html</code> in Chrome,
+                Edge or Firefox to see your Henotace Laboratory
+                website.
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            © 2026 Henotace Laboratory
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
